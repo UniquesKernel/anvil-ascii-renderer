@@ -19,7 +19,11 @@ if(BUILD_TESTING)
   message(STATUS "Using Python 3 Interpreter: ${Python3_EXECUTABLE}")
 endif()
 
-add_subdirectory(libs/sample)
+add_subdirectory(libs/algorithm)
+add_subdirectory(libs/dts)
+
+add_executable(render main.cpp)
+target_link_libraries(render PRIVATE algorithm dts)
 
 if(CMAKE_EXPORT_COMPILE_COMMANDS)
   file(CREATE_LINK

@@ -18,6 +18,8 @@ __pycache__/
 # Docs output
 /docs/doxygen/
 
+.cache/
+
 # IDEs
 .vscode/
 .idea/

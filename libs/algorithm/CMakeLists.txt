@@ -1,5 +1,5 @@
-set(MODULE_NAME sample)
-set(MODULE_SOURCE src/example.cpp)
+set(MODULE_NAME algorithm)
+set(MODULE_SOURCE src/shape.cpp)
 
 include(${CMAKE_SOURCE_DIR}/cmake/Functions.cmake)
 
